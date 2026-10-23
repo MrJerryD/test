@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add("js");
+            var c = navigator.hardwareConcurrency || 8;
+            var m = navigator.deviceMemory || 8;
+            var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+            if (c <= 2 || m <= 2 || (c <= 4 && m <= 4) || reduce) d.classList.add("lite");
+        })();
+    </script>
+
+    <title>IT Support, coming soon - Shtoggy Studio</title>
+    <meta name="description" content="IT Support from Shtoggy Studio is coming soon. Message us if you need help.">
+    <meta name="theme-color" content="#07070c">
+    <meta name="robots" content="noindex">
+
+    <link rel="icon" href="img/shtoggy-logo-design-igaming-web.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+
+<header class="site-header">
+    <div class="header-inner">
+
+        <a class="logo" href="index.html" aria-label="Shtoggy Studio, home">
+            <img src="img/Shtoggy-social-logo.svg" alt="Shtoggy Studio" width="116" height="60">
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+            <a href="index.html#top">Home</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#work">Work</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#faq">FAQ</a>
+            <a href="it-support.html" aria-current="page">IT Support <span class="soon">soon</span></a>
+            <a class="btn btn-pink" href="https://t.me/shtoggystudio" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-telegram" aria-hidden="true"></i> Contact
+            </a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+    <section class="stub">
+        <div class="wrap stub-grid">
+
+            <div class="stub-copy">
+                <span class="stamp">Coming soon</span>
+                <h1>IT Support</h1>
+                <p>
+                    This service is on its way. Need help with something right now?
+                    Message us and we’ll tell you if we can take it on.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="btn btn-lime" href="https://t.me/shtoggystudio" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-telegram" aria-hidden="true"></i> Message us
+                    </a>
+                    <a class="btn btn-ghost" href="index.html">Back to home</a>
+                </div>
+            </div>
+
+            <img class="stub-art" src="img/Test.svg" alt="" aria-hidden="true">
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+
+        <div class="footer-grid">
+
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="index.html#top">Home</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#work">Work</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#faq">FAQ</a>
+                <a href="it-support.html">IT Support</a>
+            </nav>
+
+            <div class="socials">
+                <a href="https://www.behance.net/shtoggystudio" target="_blank" rel="noopener noreferrer" aria-label="Behance"><i class="fab fa-behance" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/company/shtoggy-studio/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                <a href="https://mrjerryd.itch.io/" target="_blank" rel="noopener noreferrer" aria-label="itch.io"><i class="fas fa-gamepad" aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com/shtoggy_studio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="https://t.me/shtoggystudio" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fab fa-telegram" aria-hidden="true"></i></a>
+                <a href="mailto:shtoggystudio@gmail.com" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+                <a href="https://www.fiverr.com/s/7jjNwYb" target="_blank" rel="noopener noreferrer" aria-label="Fiverr"><span class="icon-fiverr" aria-hidden="true">fi.</span></a>
+            </div>
+
+        </div>
+
+        <p class="copyright">© <span data-year>2026</span> Shtoggy Studio. All rights reserved.</p>
+
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+
+</html>

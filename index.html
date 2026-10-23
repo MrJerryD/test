@@ -5,111 +5,153 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Shtoggy Studio is a creative design studio specializing in UI/UX design, branding, iGaming creatives, landing pages and game assets.">
-    <meta name="keywords" content="design studio, ui ux, branding, landing page, igaming, creatives, outsourcing, shtoggy studio">
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add("js");
+            var c = navigator.hardwareConcurrency || 8;
+            var m = navigator.deviceMemory || 8;
+            var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+            if (c <= 2 || m <= 2 || (c <= 4 && m <= 4) || reduce) d.classList.add("lite");
+        })();
+    </script>
 
-    <title>Shtoggy Studio - Design Outsourcing Team</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Shtoggy Studio - Graphic Design Team for Branding, Web and Ads</title>
+    <meta name="description" content="Shtoggy Studio is a graphic design team: branding and logos, websites and landing pages, ad creatives, social media, YouTube design, print and game art. Fast turnaround, clear prices.">
+    <meta name="theme-color" content="#07070c">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Shtoggy Studio - Graphic Design Team">
+    <meta property="og:description" content="Branding, websites, ad creatives and more from one reliable design team.">
+    <meta property="og:url" content="https://shtoggy.com/">
+    <meta property="og:image" content="https://shtoggy.com/img/Game.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://shtoggy.com/">
+
     <link rel="icon" href="img/shtoggy-logo-design-igaming-web.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
-
-<!-- ========================================= -->
-<!-- BACKGROUND -->
-<!-- ========================================= -->
-
-<div class="background-blur blur-1"></div>
-<div class="background-blur blur-2"></div>
+<body id="top">
 
 <!-- ========================================= -->
 <!-- HEADER -->
 <!-- ========================================= -->
 
-<header>
+<header class="site-header">
+    <div class="header-inner">
 
-    <a href="index.html" class="logo">
-        <img src="img/Shtoggy-social-logo.svg" alt="Shtoggy Studio">
-    </a>
-
-    <nav>
-        <a href="#portfolio" class="active">Services</a>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-
-        <a href="https://t.me/shtoggystudio"
-           target="_blank"
-           class="contact-btn">
-            <i class="fab fa-telegram"></i>
-            Contact
+        <a class="logo" href="index.html" aria-label="Shtoggy Studio, home">
+            <img src="img/Shtoggy-social-logo.svg" alt="Shtoggy Studio" width="116" height="60">
         </a>
-    </nav>
 
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+            <a href="index.html#top">Home</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#work">Work</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#faq">FAQ</a>
+            <a href="it-support.html">IT Support <span class="soon">soon</span></a>
+            <a class="btn btn-pink" href="https://t.me/shtoggystudio" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-telegram" aria-hidden="true"></i> Contact
+            </a>
+        </nav>
+
+    </div>
 </header>
+
+<main>
 
 <!-- ========================================= -->
 <!-- HERO -->
 <!-- ========================================= -->
 
-<section class="hero animate">
+<section class="hero">
+    <div class="wrap hero-grid">
 
-<!--    <span class="badge">-->
-<!--        Outsourcing-->
-<!--    </span>-->
+        <div class="hero-copy">
+            <h1 class="rise">Outsourcing Creative Design Studio</h1>
 
-    <h1>
-        Outsourcing Creative Design Studio
-    </h1>
+            <p class="hero-lead rise">
+                Branding, websites, iGaming, UI/UX and ad creatives that help your brand sell.
+                <!-- Web Design • Branding • UI/UX • iGaming • Ad Creatives • Promo • Banners -->
+            </p>
 
-    <p>
-        Web Design • Branding • UI/UX • iGaming
-    </p>
+            <div class="hero-actions rise">
+                <a class="btn btn-lime" href="https://t.me/shtoggystudio" target="_blank" rel="noopener noreferrer">Get a quote</a>
+                <a class="btn btn-ghost" href="#services">See prices</a>
+            </div>
+        </div>
 
-    <div class="hero-buttons">
+        <div class="collage">
+            <img class="helmets" src="img/Test.svg" alt="" aria-hidden="true">
 
-        <a href="#portfolio" class="primary-btn">
-            Check Prices
-        </a>
+            <figure class="shot shot-right">
+                <img src="img/landingPage.webp" alt="Musician landing page on a glowing laptop" width="1100" height="691">
+            </figure>
 
-        <a href="#contact" class="secondary-btn">
-            Our Socials
-        </a>
+            <figure class="shot shot-main">
+                <img src="img/branding.webp" alt="Restaurant business card and wine glass with the More Than logo" width="1100" height="688">
+            </figure>
+
+            <figure class="shot shot-left">
+                <img src="img/CreoNew.webp" alt="Set of vertical social media ad banners" width="1000" height="630">
+            </figure>
+
+            <span class="sticker st-1">Branding</span>
+            <span class="sticker st-2">Web design</span>
+            <span class="sticker st-3">Ad creatives</span>
+        </div>
 
     </div>
-
 </section>
 
 <!-- ========================================= -->
-<!-- TRUSTED -->
+<!-- EXPERIENCE WITH (soft scrolling list) -->
 <!-- ========================================= -->
 
-<section class="trusted animate">
-
-    <span>EXPERIENCE WITH</span>
-
-    <div class="marquee">
-
-        <div class="track">
-            <span>Web Design</span>
-            <span>UI/UX Design</span>
-            <span>Game Assets</span>
-            <span>Brand Identity</span>
-            <span>Creative Banners</span>
-            <span>Social Media</span>
-            <span>Promo</span>
-            <span>iGaming</span>
-
-            <span>Web Design</span>
-            <span>UI/UX Design</span>
-            <span>Game Assets</span>
-            <span>Brand Identity</span>
-            <span>Creative Banners</span>
-            <span>Social Media</span>
-            <span>Promo</span>
-            <span>iGaming</span>
+<section class="exp" aria-label="Experience with">
+    <!-- <p class="exp-label">Experience with</p> -->
+    <div class="exp-marquee">
+        <div class="exp-track">
+            <div class="exp-set"><span>Branding</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>Web design</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>UI/UX</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>Landing pages</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>Ad creatives</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>Social media</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>Game art</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>iGaming</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>YouTube design</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>Print and packaging</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>Presentations</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""></div>
+            <div class="exp-set" aria-hidden="true"><span>Branding</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>Web design</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>UI/UX</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>Landing pages</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>Ad creatives</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>Social media</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>Game art</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>iGaming</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>YouTube design</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>Print and packaging</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""><span>Presentations</span><img src="img/shtoggy-logo-design-igaming-web.png" alt=""></div>
         </div>
+    </div>
+</section>
 
+<!-- ========================================= -->
+<!-- STATEMENT (big text moves with scroll) -->
+<!-- ========================================= -->
+
+<section class="statement" data-paint data-pass aria-label="Why work with us">
+
+    <div class="statement-row row-1" aria-hidden="true">
+        <span>Fast turnaround</span><img src="img/shtoggy-logo-design-igaming-web.png" alt="">
+        <span>Clear communication</span><img src="img/shtoggy-logo-design-igaming-web.png" alt="">
+        <span>Design for business growth</span><img src="img/shtoggy-logo-design-igaming-web.png" alt="">
+    </div>
+
+    <div class="statement-row row-2" aria-hidden="true">
+        <span>Unique visuals that stand out</span><img src="img/shtoggy-logo-design-igaming-web.png" alt="">
+        <span>Long-term partnership</span><img src="img/shtoggy-logo-design-igaming-web.png" alt="">
+        <span>Reliable support</span><img src="img/shtoggy-logo-design-igaming-web.png" alt="">
+    </div>
+
+    <p class="sr-only">Fast turnaround, clear communication, design focused on business growth, unique visuals, long-term partnership and reliable support.</p>
+
+    <div class="statement-foot">
+        <p>You send a brief. We reply with a clear price and timeline, then deliver design that works for your business.</p>
+        <a class="btn btn-pink" href="https://t.me/shtoggystudio" target="_blank" rel="noopener noreferrer">Get a quote</a>
     </div>
 
 </section>
@@ -118,308 +160,459 @@
 <!-- SERVICES -->
 <!-- ========================================= -->
 
-<section class="portfolio animate" id="portfolio">
+<section class="section" id="services">
+    <div class="wrap">
 
-    <div class="section-title">
-        <span>SERVICES</span>
-        <h2>
-            What We Can Do
-        </h2>
+        <div class="section-head">
+            <h2>What we do</h2>
+            <!-- <p>Prices are starting points. Send a short brief and we’ll quote your project.</p> -->
+        </div>
+
+        <div class="services-grid" data-carousel>
+
+            <article class="service service--branding">
+                <h3>Branding and logo</h3>
+                <ul class="service-list">
+                    <li>Logo design</li>
+                    <li>Color palette and typography</li>
+                    <li>Graphic elements</li>
+                    <li>Visual identity</li>
+                </ul>
+                <p class="service-price"><small>from</small> $250</p>
+                <a class="service-link" href="https://www.behance.net/gallery/251455967/Restaurant-Branding" target="_blank" rel="noopener noreferrer">See an example</a>
+            </article>
+
+            <article class="service service--web">
+                <h3>Websites and landing pages</h3>
+                <ul class="service-list">
+                    <li>Landing pages</li>
+                    <li>Modern websites</li>
+                    <li>UI/UX design</li>
+                    <li>Built for conversion</li>
+                </ul>
+                <p class="service-price"><small>from</small> $400</p>
+                <a class="service-link" href="https://www.behance.net/gallery/235379211/Logo-Landing-for-Musician" target="_blank" rel="noopener noreferrer">See an example</a>
+            </article>
+
+            <article class="service service--creatives">
+                <h3>Ad creatives and social media</h3>
+                <ul class="service-list">
+                    <li>Banners</li>
+                    <li>Social ads</li>
+                    <li>Posts and carousels</li>
+                    <li>AI-Generations</li>
+                </ul>
+                <p class="service-price"><small>from</small> $20</p>
+                <a class="service-link" href="https://www.behance.net/gallery/231714123/PWA-Social-Media-Banners" target="_blank" rel="noopener noreferrer">See an example</a>
+            </article>
+
+            <article class="service service--yt">
+                <h3>YouTube design</h3>
+                <ul class="service-list">
+                    <li>Channel branding</li>
+                    <li>Thumbnails</li>
+                    <li>Banners and avatars</li>
+                    <li>Channel design</li>
+                </ul>
+                <p class="service-price service-price--quote">Ask for a quote</p>
+                <a class="service-link" href="https://t.me/shtoggystudio" target="_blank" rel="noopener noreferrer">Message us</a>
+            </article>
+
+            <article class="service service--print">
+                <h3>Print, packaging and presentations</h3>
+                <ul class="service-list">
+                    <li>Print design</li>
+                    <li>Packaging design</li>
+                    <li>Presentations</li>
+                    <li>Marketing materials</li>
+                </ul>
+                <p class="service-price service-price--quote">Ask for a quote</p>
+                <a class="service-link" href="https://t.me/shtoggystudio" target="_blank" rel="noopener noreferrer">Message us</a>
+            </article>
+
+            <article class="service service--game">
+                <h3>Game art and iGaming visuals</h3>
+                <ul class="service-list">
+                    <li>Game assets</li>
+                    <li>Key art</li>
+                    <li>Promo and campaign visuals</li>
+                    <li>Characters and icons</li>
+                </ul>
+                <p class="service-price service-price--quote">Ask for a quote</p>
+                <a class="service-link" href="https://www.behance.net/gallery/240156489/Santa-VS-Grinch-2d-Game-art" target="_blank" rel="noopener noreferrer">See an example</a>
+            </article>
+
+            <article class="service service--it">
+                <h3>IT Support</h3>
+                <p class="service-soon">A new service is on its way.</p>
+                <p class="service-price">Coming soon</p>
+                <a class="service-link" href="it-support.html">Learn more</a>
+            </article>
+
+            <article class="service service--cta">
+                <h3>Not sure what you need?</h3>
+                <p class="service-soon">Tell us your goal and we’ll suggest what fits and what it costs.</p>
+                <a class="btn btn-soft" href="https://t.me/shtoggystudio" target="_blank" rel="noopener noreferrer">Get a quote</a>
+            </article>
+
+        </div>
     </div>
-
-    <div class="grid">
-        <a href="https://www.behance.net/gallery/251455967/Restaurant-Branding"
-           target="_blank" class="card">
-            <img src="img/branding.jpg" alt="Promo banners">
-            <div class="info">
-                <h3>Branding</h3>
-                <p>Logo design, color palette, typography, graphic elements, visual identity.</p>
-                <strong>from $250</strong>
-            </div>
-        </a>
-
-        <a href="https://www.behance.net/gallery/235379211/Logo-Landing-for-Musician"
-           target="_blank"
-           class="card">
-
-            <img src="img/landingPage.jpg"
-                 alt="Landing page">
-
-            <div class="info">
-                <h3>Web Design</h3>
-                <p>Modern websites, landing pages and UI/UX focused on conversion and user experience.</p>
-                <strong>from $400</strong>
-            </div>
-        </a>
-
-        <a href="https://www.behance.net/gallery/231714123/PWA-Social-Media-Banners"
-           target="_blank"
-           class="card">
-
-            <img src="img/CreoNew.jpg" alt="iGaming creatives">
-
-            <div class="info">
-                <h3>Social Media & Creatives</h3>
-                <p>Banners, social ads, iGaming campaigns and high-converting marketing visuals.</p>
-                <strong>from $20</strong>
-            </div>
-        </a>
-    </div>
-
 </section>
+
+<!-- ========================================= -->
+<!-- HOW IT WORKS -->
+<!-- ========================================= -->
+
+<section class="section" id="process">
+    <div class="wrap">
+
+        <div class="section-head">
+            <h2>How we work</h2>
+            <!-- <p>Simple and clear, so you always know what happens next.</p> -->
+        </div>
+
+        <ol class="steps" data-carousel>
+            <li class="step">
+                <span class="step-num">1</span>
+                <h3>Send a brief</h3>
+                <p>Tell us what you need, where it will be used and when you need it.</p>
+            </li>
+            <li class="step">
+                <span class="step-num">2</span>
+                <h3>See examples and agree</h3>
+                <p>We show similar work, then agree on the scope, price and timeline.</p>
+            </li>
+            <li class="step">
+                <span class="step-num">3</span>
+                <h3>Pay 50% upfront</h3>
+                <p>Once the details are agreed, you pay half upfront and we start working.</p>
+            </li>
+            <li class="step">
+                <span class="step-num">4</span>
+                <h3>Review with a watermark</h3>
+                <p>You get the draft with a watermark, so you can check it and ask for changes.</p>
+            </li>
+            <li class="step">
+                <span class="step-num">5</span>
+                <h3>Approve and receive</h3>
+                <p>After your approval, we deliver the final files without the watermark.</p>
+            </li>
+            <li class="step step--finish">
+                <span class="step-num">6</span>
+                <h3>Finish</h3>
+                <p>Done! We’d be happy to work with you again.</p>
+            </li>
+        </ol>
+
+    </div>
+</section>
+
+<!-- ========================================= -->
+<!-- WORK -->
+<!-- ========================================= -->
+
+<section class="section" id="work">
+    <div class="wrap">
+
+        <div class="section-head">
+            <h2>Recent work</h2>
+            <!-- <p>A few projects from our Behance. Open any of them to see the full case.</p> -->
+        </div>
+
+        <div class="chips" role="group" aria-label="Filter projects">
+            <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="branding" aria-pressed="false">Branding</button>
+            <button class="chip" type="button" data-filter="web" aria-pressed="false">Web design</button>
+            <button class="chip" type="button" data-filter="ads" aria-pressed="false">Ads and social</button>
+            <button class="chip" type="button" data-filter="game" aria-pressed="false">Game art</button>
+            <button class="chip" type="button" data-filter="igaming" aria-pressed="false">iGaming</button>
+        </div>
+
+        <div class="work-grid" data-carousel>
+
+            <article class="work-item" data-cat="branding">
+                <a href="https://www.behance.net/gallery/251455967/Restaurant-Branding" target="_blank" rel="noopener noreferrer">
+                    <figure><img src="img/branding.webp" alt="Restaurant business card and wine glass with the More Than logo" width="1100" height="688" loading="lazy" decoding="async"></figure>
+                    <h3>Restaurant branding</h3>
+                    <p>Logo and visual identity</p>
+                </a>
+            </article>
+
+            <article class="work-item" data-cat="web">
+                <a href="https://www.behance.net/gallery/235379211/Logo-Landing-for-Musician" target="_blank" rel="noopener noreferrer">
+                    <figure><img src="img/landingPage.webp" alt="Musician landing page on a glowing laptop" width="1100" height="691" loading="lazy" decoding="async"></figure>
+                    <h3>Logo and landing for a musician</h3>
+                    <p>Web design</p>
+                </a>
+            </article>
+
+            <article class="work-item" data-cat="web">
+                <a href="https://www.behance.net/gallery/238532891/CRM-Platform-Landing-Page-Logo" target="_blank" rel="noopener noreferrer">
+                    <figure><img src="img/Ui-ux.webp" alt="CRM platform interface on laptop and phone" width="800" height="500" loading="lazy" decoding="async"></figure>
+                    <h3>CRM platform landing and logo</h3>
+                    <p>UI/UX and landing page</p>
+                </a>
+            </article>
+
+            <article class="work-item" data-cat="ads">
+                <a href="https://www.behance.net/gallery/231714123/PWA-Social-Media-Banners" target="_blank" rel="noopener noreferrer">
+                    <figure><img src="img/CreoNew.webp" alt="Set of vertical social media ad banners" width="1000" height="630" loading="lazy" decoding="async"></figure>
+                    <h3>Social media banners</h3>
+                    <p>Ad creatives for social platforms</p>
+                </a>
+            </article>
+
+            <article class="work-item" data-cat="game">
+                <a href="https://www.behance.net/gallery/240156489/Santa-VS-Grinch-2d-Game-art" target="_blank" rel="noopener noreferrer">
+                    <figure><img src="img/Game.webp" alt="Santa, Grinch and ninja characters from a 2D game art set" width="800" height="500" loading="lazy" decoding="async"></figure>
+                    <h3>Santa vs Grinch</h3>
+                    <p>2D game art and assets</p>
+                </a>
+            </article>
+
+            <article class="work-item" data-cat="ads igaming">
+                <a href="https://www.behance.net/gallery/231714123/PWA-Social-Media-Banners" target="_blank" rel="noopener noreferrer">
+                    <figure><img src="img/Creo.webp" alt="Casino app promo creatives" width="800" height="500" loading="lazy" decoding="async"></figure>
+                    <h3>iGaming creatives</h3>
+                    <p>Banners and social media</p>
+                </a>
+            </article>
+
+            <article class="work-item" data-cat="ads igaming">
+                <a href="https://www.behance.net/gallery/231720845/Gambling-Promo-Banners" target="_blank" rel="noopener noreferrer">
+                    <figure><img src="img/promoForGambling.webp" alt="Promo banner with an explorer, a cat and a mummy" width="1050" height="660" loading="lazy" decoding="async"></figure>
+                    <h3>Gambling projects</h3>
+                    <p>Promo banners</p>
+                </a>
+            </article>
+
+            <article class="work-item" data-cat="ads igaming">
+                <a href="https://www.behance.net/gallery/242059037/Egypt-Promo-Collection-igaming" target="_blank" rel="noopener noreferrer">
+                    <figure><img src="img/Promo-5.webp" alt="Online casino lobby shown on a laptop" width="800" height="500" loading="lazy" decoding="async"></figure>
+                    <h3>Promo designs</h3>
+                    <p>Creative designs for iGaming</p>
+                </a>
+            </article>
+
+        </div>
+
+        <div class="work-more">
+            <a class="btn btn-ghost" href="https://www.behance.net/shtoggystudio" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-behance" aria-hidden="true"></i> Full portfolio on Behance
+            </a>
+            <a class="btn btn-lime" href="https://t.me/shtoggystudio" target="_blank" rel="noopener noreferrer">Get a quote</a>
+        </div>
+
+    </div>
+</section>
+
+<div class="drip drip--pink" data-paint aria-hidden="true"><svg class="drip-svg" viewBox="0 0 1200 120" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="0" y="0" width="1200" height="16"/><circle cx="0" cy="14" r="15"/><circle cx="80" cy="14" r="15"/><circle cx="153" cy="14" r="11"/><circle cx="209" cy="14" r="15"/><circle cx="294" cy="14" r="10"/><circle cx="345" cy="14" r="15"/><circle cx="409" cy="14" r="10"/><circle cx="459" cy="14" r="8"/><circle cx="542" cy="14" r="14"/><circle cx="615" cy="14" r="10"/><circle cx="699" cy="14" r="8"/><circle cx="777" cy="14" r="9"/><circle cx="825" cy="14" r="8"/><circle cx="882" cy="14" r="11"/><circle cx="965" cy="14" r="8"/><circle cx="1039" cy="14" r="13"/><circle cx="1112" cy="14" r="11"/><circle cx="1190" cy="14" r="11"/><rect x="33" y="8" width="14" height="82.8" rx="7"/><circle cx="40" cy="88.8" r="10.2"/><ellipse cx="36.4" cy="86.2" rx="2.0" ry="3.6" fill="#fff" opacity=".28"/><rect x="110" y="8" width="10" height="80.8" rx="5"/><circle cx="115" cy="86.8" r="7.2"/><ellipse cx="112.5" cy="85.0" rx="1.4" ry="2.5" fill="#fff" opacity=".28"/><rect x="216" y="8" width="18" height="27.0" rx="9"/><circle cx="225" cy="33.0" r="13.0"/><ellipse cx="220.4" cy="29.8" rx="2.6" ry="4.5" fill="#fff" opacity=".28"/><rect x="325" y="8" width="14" height="48.8" rx="7"/><circle cx="332" cy="54.8" r="10.2"/><ellipse cx="328.4" cy="52.2" rx="2.0" ry="3.6" fill="#fff" opacity=".28"/><rect x="465" y="8" width="14" height="22.8" rx="7"/><circle cx="472" cy="28.8" r="10.2"/><ellipse cx="468.4" cy="26.2" rx="2.0" ry="3.6" fill="#fff" opacity=".28"/><rect x="550" y="8" width="10" height="73.8" rx="5"/><circle cx="555" cy="79.8" r="7.2"/><ellipse cx="552.5" cy="78.0" rx="1.4" ry="2.5" fill="#fff" opacity=".28"/><rect x="636" y="8" width="14" height="68.8" rx="7"/><circle cx="643" cy="74.8" r="10.2"/><ellipse cx="639.4" cy="72.2" rx="2.0" ry="3.6" fill="#fff" opacity=".28"/><rect x="721" y="8" width="10" height="22.8" rx="5"/><circle cx="726" cy="28.8" r="7.2"/><ellipse cx="723.5" cy="27.0" rx="1.4" ry="2.5" fill="#fff" opacity=".28"/><rect x="822" y="8" width="12" height="27.3" rx="6"/><circle cx="828" cy="33.3" r="8.7"/><ellipse cx="825.0" cy="31.1" rx="1.7" ry="3.0" fill="#fff" opacity=".28"/><rect x="954" y="8" width="18" height="67.0" rx="9"/><circle cx="963" cy="73.0" r="13.0"/><ellipse cx="958.5" cy="69.8" rx="2.6" ry="4.5" fill="#fff" opacity=".28"/><rect x="1086" y="8" width="10" height="47.8" rx="5"/><circle cx="1091" cy="53.8" r="7.2"/><ellipse cx="1088.5" cy="52.0" rx="1.4" ry="2.5" fill="#fff" opacity=".28"/></g></svg></div>
 
 <!-- ========================================= -->
 <!-- ABOUT -->
 <!-- ========================================= -->
 
-<section class="about animate" id="about">
+<section class="section" id="about">
+    <div class="wrap about-grid">
 
-    <div class="section-title">
+        <div class="about-copy">
+            <h2>Creative graphic designers on your side</h2>
+            <p>Shtoggy Studio is a team of creative graphic designers and IT specialists that works as your outsourced department. Branding, websites, ad creatives, social media, YouTube design, print and game art, all in one place.</p>
 
-        <span>ABOUT US</span>
-
-        <h2>
-            Design Partner For Growing Brands
-        </h2>
-
-    </div>
-
-
-    <div class="hero-about">
-
-        <div class="left">
-
-            <h3>
-                <span class="spanone">Outsourcing design team for</span>
-                <br>
-                <span class="spantwo">UI/UX, Branding & Visuals</span>
-            </h3>
-
-            <p class="desc">
-                Shtoggy Studio is a creative design team.
-                <br><br>
-                We create high-converting landing pages,
-                branding, iGaming creatives and marketing assets.
-                <br><br>
-                We focus on speed, quality and long-term collaboration.
-            </p>
-
+            <ul class="service-list">
+                <li>Fast turnaround and clear communication</li>
+                <li>Design focused on business growth</li>
+                <li>Unique visuals that stand out</li>
+                <li>Long-term partnership and reliable support</li>
+            </ul>
         </div>
 
-        <div class="right">
+        <div class="stats">
+            <div class="stat"><strong>50+</strong><span>Projects completed</span></div>
+            <div class="stat"><strong>30+</strong><span>Happy clients</span></div>
+            <div class="stat"><strong>5+</strong><span>Years of experience</span></div>
+            <div class="stat"><strong>98%</strong><span>Client satisfaction</span></div>
+        </div>
 
-            <img src="img/Test.svg"
-                 class="hero-img"
-                 alt="Design Studio">
+    </div>
+</section>
 
-            <div class="stats">
-                <div class="stat">
-                    <div class="icon">🚀</div>
-                    <div>
-                        <h4>50+</h4>
-                        <p>Projects Completed</p>
-                    </div>
-                </div>
+<!-- ========================================= -->
+<!-- WHO WE WORK WITH -->
+<!-- ========================================= -->
 
-                <div class="stat">
-                    <div class="icon">👥</div>
-                    <div>
-                        <h4>30+</h4>
-                        <p>Happy Clients</p>
-                    </div>
-                </div>
+<section class="section" id="clients">
+    <div class="wrap">
 
-                <div class="stat">
-                    <div class="icon">🏆</div>
-                    <div>
-                        <h4>5+</h4>
-                        <p>Years of Experience</p>
-                    </div>
-                </div>
-                <div class="stat">
-                    <div class="icon">⭐</div>
-                    <div>
-                        <h4>98%</h4>
-                        <p>Client Satisfaction</p>
-                    </div>
-                </div>
+        <div class="section-head">
+            <h2>Who we work with</h2>
+        </div>
 
+        <div class="audience-grid">
+
+            <div class="who who--lime">
+                <h3>Small businesses and local brands</h3>
+                <p>Logo, branding and social media visuals that make a small business look established.</p>
             </div>
+
+            <div class="who who--purple">
+                <h3>Startups and SaaS products</h3>
+                <p>UI/UX, landing pages and logos that give a product a clear first impression.</p>
+            </div>
+
+            <div class="who who--pink">
+                <h3>Creators and YouTubers</h3>
+                <p>Channel branding, thumbnails and social visuals that help your content get noticed.</p>
+            </div>
+
+            <div class="who who--white">
+                <h3>Marketing teams and iGaming brands</h3>
+                <p>Ad creatives, banners and promo visuals for campaigns that need to ship fast.</p>
+            </div>
+
+        </div>
+
+        <div class="audience-cta">
+            <p>Sound like you?</p>
+            <a class="btn btn-lime" href="#contact">Tell us about your project</a>
         </div>
 
     </div>
-
 </section>
 
 <!-- ========================================= -->
-<!-- PROJECTS -->
+<!-- FAQ -->
 <!-- ========================================= -->
 
-<section class="projects animate" id="projects">
+<section class="section" id="faq">
+    <div class="wrap faq-layout">
 
-    <div class="section-title">
-        <span>OUR PROJECTS</span>
-        <h2>Recent Work</h2>
-    </div>
-
-    <div class="services">
-
-        <div class="card">
-
-            <a href="https://www.behance.net/gallery/231714123/PWA-Social-Media-Banners"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="card-link">
-                <img src="img/Creo.jpg" alt="iGaming creatives">
-                <div class="overlay">
-                    <h3>iGaming Creatives</h3>
-                    <p>Banners, social media</p>
-                    <span class="tag pink">Design</span>
-                </div>
-            </a>
-
+        <div class="faq-intro">
+            <h2>Common questions</h2>
+            <p>Can’t find your answer? Write to us on Telegram and we’ll reply.</p>
         </div>
 
-        <div class="card">
+        <div class="faq-list">
 
-            <a href="https://www.behance.net/gallery/238532891/CRM-Platform-Landing-Page-Logo"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="card-link">
+            <details>
+                <summary>What do you need to start?</summary>
+                <p>A short brief: what you need, where it will be used, your logo and brand colors if you have them, and any references you like.</p>
+            </details>
 
-                <img src="img/Ui-ux.jpg" alt="Landing page">
-                <div class="overlay">
-                    <h3>UI/UX</h3>
-                    <p>Modern websites, landing pages</p>
-                    <span class="tag purple">Development</span>
-                </div>
-            </a>
+            <details>
+                <summary>How much does it cost?</summary>
+                <p>Prices start from $20 for ad creatives, $250 for branding and $400 for websites. The final price depends on the scope, so send a brief and we’ll quote your project.</p>
+            </details>
 
-        </div>
+            <details>
+                <summary>How fast can you deliver?</summary>
+                <p>It depends on the scope. Banners and social creatives are quick, while websites and branding are planned after we agree on the brief. Tell us your deadline and we’ll say honestly if it works.</p>
+            </details>
 
-        <div class="card">
+            <details>
+                <summary>Which industries do you work with?</summary>
+                <p>Small businesses, startups, creators and marketing teams. iGaming and game art are one of our specialties, with plenty of examples in the portfolio.</p>
+            </details>
 
-            <a href="https://www.behance.net/gallery/231720845/Gambling-Promo-Banners"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="card-link">
-
-                <img src="img/promoForGambling.png" alt="Game assets">
-                <div class="overlay">
-                    <h3>Gambling Projects</h3>
-                    <p>Logo, branding & visual identity</p>
-                    <span class="tag pink">Design</span>
-                </div>
-            </a>
-
-        </div>
-
-
-        <div class="card">
-
-            <a href="https://www.behance.net/gallery/240156489/Santa-VS-Grinch-2d-Game-art"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="card-link">
-
-                <img src="img/Game.jpg" alt="Game assets">
-                <div class="overlay">
-                    <h3>Game Assets</h3>
-                    <p>2D game art & assets </p>
-                    <span class="tag purple">Development</span>
-                </div>
-            </a>
-
-        </div>
-
-        <div class="card">
-
-            <a href="https://www.behance.net/gallery/242059037/Egypt-Promo-Collection-igaming"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="card-link">
-
-                <img src="img/Promo-5.jpg" alt="Promo banners">
-                <div class="overlay">
-                    <h3>Promo</h3>
-                    <p>Creative designs</p>
-                    <span class="tag pink">Design</span>
-                </div>
-            </a>
+            <details>
+                <summary>Can I see more of your work?</summary>
+                <p>Sure. The full portfolio is on Behance, and we can share examples close to your niche.</p>
+            </details>
 
         </div>
 
     </div>
-
 </section>
 
+<div class="drip drip--lime" data-paint aria-hidden="true"><svg class="drip-svg" viewBox="0 0 1200 120" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="0" y="0" width="1200" height="16"/><circle cx="0" cy="14" r="12"/><circle cx="50" cy="14" r="8"/><circle cx="132" cy="14" r="12"/><circle cx="204" cy="14" r="14"/><circle cx="282" cy="14" r="13"/><circle cx="335" cy="14" r="11"/><circle cx="397" cy="14" r="15"/><circle cx="442" cy="14" r="11"/><circle cx="526" cy="14" r="15"/><circle cx="572" cy="14" r="9"/><circle cx="622" cy="14" r="15"/><circle cx="693" cy="14" r="8"/><circle cx="770" cy="14" r="14"/><circle cx="837" cy="14" r="8"/><circle cx="895" cy="14" r="8"/><circle cx="977" cy="14" r="13"/><circle cx="1064" cy="14" r="10"/><circle cx="1148" cy="14" r="11"/><rect x="33" y="8" width="14" height="55.8" rx="7"/><circle cx="40" cy="61.8" r="10.2"/><ellipse cx="36.4" cy="59.2" rx="2.0" ry="3.6" fill="#fff" opacity=".28"/><rect x="150" y="8" width="10" height="82.8" rx="5"/><circle cx="155" cy="88.8" r="7.2"/><ellipse cx="152.5" cy="87.0" rx="1.4" ry="2.5" fill="#fff" opacity=".28"/><rect x="243" y="8" width="18" height="74.0" rx="9"/><circle cx="252" cy="80.0" r="13.0"/><ellipse cx="247.4" cy="76.8" rx="2.6" ry="4.5" fill="#fff" opacity=".28"/><rect x="341" y="8" width="12" height="43.3" rx="6"/><circle cx="347" cy="49.3" r="8.7"/><ellipse cx="344.0" cy="47.1" rx="1.7" ry="3.0" fill="#fff" opacity=".28"/><rect x="457" y="8" width="12" height="35.3" rx="6"/><circle cx="463" cy="41.3" r="8.7"/><ellipse cx="460.0" cy="39.1" rx="1.7" ry="3.0" fill="#fff" opacity=".28"/><rect x="543" y="8" width="10" height="76.8" rx="5"/><circle cx="548" cy="82.8" r="7.2"/><ellipse cx="545.5" cy="81.0" rx="1.4" ry="2.5" fill="#fff" opacity=".28"/><rect x="620" y="8" width="14" height="54.8" rx="7"/><circle cx="627" cy="60.8" r="10.2"/><ellipse cx="623.4" cy="58.2" rx="2.0" ry="3.6" fill="#fff" opacity=".28"/><rect x="739" y="8" width="10" height="69.8" rx="5"/><circle cx="744" cy="75.8" r="7.2"/><ellipse cx="741.5" cy="74.0" rx="1.4" ry="2.5" fill="#fff" opacity=".28"/><rect x="848" y="8" width="14" height="77.8" rx="7"/><circle cx="855" cy="83.8" r="10.2"/><ellipse cx="851.4" cy="81.2" rx="2.0" ry="3.6" fill="#fff" opacity=".28"/><rect x="950" y="8" width="14" height="38.8" rx="7"/><circle cx="957" cy="44.8" r="10.2"/><ellipse cx="953.4" cy="42.2" rx="2.0" ry="3.6" fill="#fff" opacity=".28"/><rect x="1040" y="8" width="10" height="85.8" rx="5"/><circle cx="1045" cy="91.8" r="7.2"/><ellipse cx="1042.5" cy="90.0" rx="1.4" ry="2.5" fill="#fff" opacity=".28"/><rect x="1143" y="8" width="14" height="37.8" rx="7"/><circle cx="1150" cy="43.8" r="10.2"/><ellipse cx="1146.4" cy="41.2" rx="2.0" ry="3.6" fill="#fff" opacity=".28"/></g></svg></div>
+
 <!-- ========================================= -->
-<!-- CTA -->
+<!-- CONTACT -->
 <!-- ========================================= -->
 
-<section class="cta-block animate">
+<section class="section" id="contact">
+    <div class="wrap">
+        <div class="contact-panel">
 
-    <span>
-        Need a design partner?
-    </span>
+            <div class="contact-copy">
+                <h2>Need design? Tell us what you need</h2>
+                <p>Telegram is the fastest way to reach us. You can also send the form and we’ll answer by email or Telegram.</p>
 
-    <h2>
-        Let's build something awesome together
-    </h2>
+                <div class="contact-links">
+                    <a class="btn btn-soft" href="https://t.me/shtoggystudio" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-telegram" aria-hidden="true"></i> Telegram
+                    </a>
+                    <a class="btn btn-soft" href="mailto:shtoggystudio@gmail.com">
+                        <i class="fas fa-envelope" aria-hidden="true"></i> Email
+                    </a>
+                </div>
+            </div>
 
-    <a href="https://t.me/shtoggystudio"
-       target="_blank"
-       class="primary-btn">
+            <form class="contact-form" id="contact-form" action="https://formspree.io/f/mgaawgnp" method="POST" novalidate>
+                <input type="hidden" name="_subject" value="New request from shtoggy.com">
+                <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <div class="field">
+                    <label for="cf-name">Your name</label>
+                    <input id="cf-name" name="name" type="text" autocomplete="name" required>
+                </div>
 
-        Contact Us
+                <div class="field">
+                    <label for="cf-contact">Telegram or email</label>
+                    <input id="cf-contact" name="contact" type="text" autocomplete="email" required>
+                </div>
 
-    </a>
+                <div class="field">
+                    <label for="cf-message">What do you need?</label>
+                    <textarea id="cf-message" name="message" rows="4" required></textarea>
+                </div>
 
+                <button class="btn btn-lime" type="submit">Send request</button>
+                <p class="form-note" id="form-note" role="status">Your request goes straight to our inbox. We’ll reply by email or Telegram.</p>
+            </form>
+
+        </div>
+    </div>
 </section>
+
+</main>
 
 <!-- ========================================= -->
 <!-- FOOTER -->
 <!-- ========================================= -->
 
-<footer>
+<footer class="site-footer">
+    <div class="wrap">
 
-    <div class="socials" id="contact">
+        <div class="footer-grid">
 
-        <a href="https://www.behance.net/shtoggystudio" target="_blank">
-            <i class="fab fa-behance"></i>
-        </a>
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="index.html#top">Home</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#work">Work</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#faq">FAQ</a>
+                <a href="it-support.html">IT Support</a>
+            </nav>
 
-        <a href="https://www.linkedin.com/company/shtoggy-studio/" target="_blank">
-            <i class="fab fa-linkedin"></i>
-        </a>
+            <div class="socials">
+                <a href="https://www.behance.net/shtoggystudio" target="_blank" rel="noopener noreferrer" aria-label="Behance"><i class="fab fa-behance" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/company/shtoggy-studio/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                <a href="https://mrjerryd.itch.io/" target="_blank" rel="noopener noreferrer" aria-label="itch.io"><i class="fas fa-gamepad" aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com/shtoggy_studio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="https://t.me/shtoggystudio" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fab fa-telegram" aria-hidden="true"></i></a>
+                <a href="mailto:shtoggystudio@gmail.com" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+                <a href="https://www.fiverr.com/s/7jjNwYb" target="_blank" rel="noopener noreferrer" aria-label="Fiverr"><span class="icon-fiverr" aria-hidden="true">fi.</span></a>
+            </div>
 
-        <a href="https://mrjerryd.itch.io/" target="_blank">
-            <i class="fas fa-gamepad"></i>
-        </a>
+        </div>
 
-        <a href="https://www.instagram.com/shtoggy_studio/" target="_blank">
-            <i class="fab fa-instagram"></i>
-        </a>
-
-        <a href="https://t.me/shtoggystudio" target="_blank">
-            <i class="fab fa-telegram"></i>
-        </a>
-
-        <a href="mailto:shtoggystudio@gmail.com">
-            <i class="fas fa-envelope"></i>
-        </a>
+        <p class="copyright">© <span data-year>2026</span> Shtoggy Studio. All rights reserved.</p>
 
     </div>
-
-    <p>
-        © 2026 Shtoggy Studio. All rights reserved.
-    </p>
-
 </footer>
 
-<script src="script.js"></script>
+<script src="js/main.js"></script>
 
 </body>
 
 </html>
-
