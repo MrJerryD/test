@@ -97,6 +97,104 @@
     });
 
     // =========================================
+    // PACKAGE TABS + ORDER BUTTONS
+    // =========================================
+
+    var pkgTabs = Array.prototype.slice.call(document.querySelectorAll(".pkg-tab"));
+
+    function selectTab(tab, focus) {
+        pkgTabs.forEach(function (t) {
+            var active = t === tab;
+            t.setAttribute("aria-selected", String(active));
+            t.tabIndex = active ? 0 : -1;
+
+            var panel = document.getElementById(t.getAttribute("aria-controls"));
+            if (panel) panel.hidden = !active;
+        });
+
+        var shown = document.getElementById(tab.getAttribute("aria-controls"));
+        var grid = shown && shown.querySelector("[data-carousel]");
+        if (grid) {
+            grid.scrollLeft = 0;
+            if (grid._carouselUpdate) grid._carouselUpdate();
+        }
+
+        if (focus) tab.focus();
+    }
+
+    pkgTabs.forEach(function (tab, i) {
+        tab.addEventListener("click", function () { selectTab(tab, false); });
+
+        tab.addEventListener("keydown", function (e) {
+            var next = null;
+            if (e.key === "ArrowRight") next = pkgTabs[(i + 1) % pkgTabs.length];
+            if (e.key === "ArrowLeft") next = pkgTabs[(i - 1 + pkgTabs.length) % pkgTabs.length];
+            if (next) {
+                e.preventDefault();
+                selectTab(next, true);
+            }
+        });
+    });
+
+    // "Order this package" jumps to the form and fills in the package name
+    document.querySelectorAll("[data-package]").forEach(function (link) {
+        link.addEventListener("click", function () {
+            var field = document.getElementById("cf-message");
+            if (!field) return;
+
+            var prefix = "I\u2019m interested in: ";
+            var line = prefix + link.getAttribute("data-package") + ".\n";
+            var current = field.value;
+
+            if (!current.trim() || current.indexOf(prefix) === 0) {
+                field.value = line;
+            } else {
+                field.value = line + current;
+            }
+
+            setTimeout(function () {
+                field.focus({ preventScroll: true });
+            }, 700);
+        });
+    });
+
+    // =========================================
+    // SINGLE ITEMS: short pulse + jump link
+    // =========================================
+
+    function flash(el) {
+        if (lite || el.classList.contains("is-flash")) return;
+        el.classList.add("is-flash");
+        setTimeout(function () { el.classList.remove("is-flash"); }, 2200);
+    }
+
+    if ("IntersectionObserver" in window && !lite) {
+        var flashObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (!entry.isIntersecting) return;
+                flash(entry.target);
+                flashObserver.unobserve(entry.target);
+            });
+        }, { threshold: 0.6 });
+
+        document.querySelectorAll(".pkg-single").forEach(function (el) {
+            flashObserver.observe(el);
+        });
+    }
+
+    var jump = document.querySelector(".pkg-jump");
+    if (jump) {
+        jump.addEventListener("click", function () {
+            var panel = document.querySelector(".pkg-panel:not([hidden])");
+            var target = panel && panel.querySelector(".pkg-single");
+            if (!target) return;
+
+            target.scrollIntoView({ behavior: lite ? "auto" : "smooth", block: "center" });
+            setTimeout(function () { flash(target); }, lite ? 0 : 650);
+        });
+    }
+
+    // =========================================
     // CONTACT FORM (sent through Formspree, visitor stays on the page)
     // =========================================
 
